@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Dataset and Generated Images
+dataset/
+generated_images/
+checkpoints/
+*.pth
+*.pkl
