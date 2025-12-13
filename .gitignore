@@ -212,3 +212,14 @@ generated_images/
 checkpoints/
 *.pth
 *.pkl
+
+# Additional dataset folders and heavy files
+dataset*/
+datasets/
+data/
+results/
+plots/
+*.csv
+*.parquet
+embeddings*.csv
+pca_*.png

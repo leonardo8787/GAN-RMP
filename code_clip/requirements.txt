@@ -1,0 +1,12 @@
+transformers>=4.30.0
+torch>=2.0.0
+torchvision>=0.15.0
+accelerate>=0.20.3
+huggingface-hub>=0.18.0
+safetensors
+numpy>=1.23
+Pillow>=9.0
+tqdm>=4.64
+ftfy
+regex
+typing_extensions
